@@ -17,6 +17,8 @@
 
 - https://linked.is/ — link-in-bio pages plus a URL shortener, QR codes and analytics (free plan with unlimited links)
 
+- https://liite.co/ — link-in-bio pages and small websites built from blocks, plus HTML/PDF hosting, short links and QR codes (free plan; 60% off yearly plans for students, educators, nonprofits and startups)
+
 - https://linktr.ee/
 - https://biosites.com/
 - https://bio.link/
