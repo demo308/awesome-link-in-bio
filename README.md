@@ -19,6 +19,8 @@
 
 - https://liite.co/ — link-in-bio pages and small websites built from blocks, plus HTML/PDF hosting, short links and QR codes (free plan; 60% off yearly plans for students, educators, nonprofits and startups)
 
+- https://from.band/ — fromband: link-in-bio artist page for musicians; upload and sell music, merch and fan memberships, and list concerts and events with ticket links (free for artists and listeners; paid artist plans; 0% platform fee)
+
 - https://linktr.ee/
 - https://biosites.com/
 - https://bio.link/
