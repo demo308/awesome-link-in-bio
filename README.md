@@ -19,6 +19,8 @@
 
 - https://liite.co/ — link-in-bio pages and small websites built from blocks, plus HTML/PDF hosting, short links and QR codes (free plan; 60% off yearly plans for students, educators, nonprofits and startups)
 
+- https://brewpage.app/templates/link-page — link page template you copy and edit: your links and a newsletter sign-up that saves addresses, hosted free for a time you set; works on your own domain with a free profile
+
 - https://linktr.ee/
 - https://biosites.com/
 - https://bio.link/
