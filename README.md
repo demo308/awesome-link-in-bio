@@ -33,3 +33,4 @@
 - https://guns.lol/
 - https://e-z.bio/
 - https://closer2.me/ — managed messaging service that delivers a creator's OnlyFans, Fansly or Fanvue link when fans tap Text on their Instagram profile (18+ audience)
+- https://aibio.site/ — link in bio, personal website and professional profile in one page, built by chatting with ChatGPT, Claude, Gemini or Perplexity; each profile is also served as Markdown, JSON and llms.txt (free plan)
